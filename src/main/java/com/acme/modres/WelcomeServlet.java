@@ -19,6 +19,6 @@ public class WelcomeServlet extends HttpServlet {
 		response.setContentType("text/plain");
 		
 		PrintWriter out = response.getWriter(); 
-        out.println(" Enjoy!");
+        out.println("Hello and Enjoy!");
 	}
 }
